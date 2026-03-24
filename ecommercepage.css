@@ -1,0 +1,116 @@
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: rgb(15, 15, 43);
+}
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.header h2{
+    color: white;
+    margin-left: 10px;
+}
+.right-section input{
+    display: flex;
+width: 200px;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.navbar{
+    display: flex;
+    gap: 5px;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin-right: 10px;
+}
+.hero{
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+
+    margin-top: 20px;
+}
+
+.image-card img{
+
+   width: 100%;
+    max-width: 450px;
+    height: fit-content;
+    display: flex;
+    height: fit-content;
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+.content-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    
+    width: 400px;
+    height: fit-content;
+     border-radius: 20px;
+     padding: 10px;
+
+}
+.content-card h2{
+    color: rgb(15, 15, 43);
+    font-family: poppins;
+    font-size: 35px;
+    
+}
+.content-card p{
+    margin: 0%;
+
+}
+.content-card button{
+    background-color:  rgb(15, 15, 43);
+    color: white;
+    border: none;
+    border-radius: 20px; 
+    padding: 15px 10px;
+}
+.Offer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: rgb(243, 243, 243);
+    border-radius: 10px;
+    border: 1px solid rgb(232, 232, 232);
+    margin-top: 10px;
+
+    padding: 10px;
+}
+.Offer p{
+    margin-top :5px;
+    text-align: center;
+}
+.Offer h3{
+padding-top: 10px;
+  margin: 0%;
+  color: rgb(15, 15, 43);
+}
+.Offer button{
+    background-color: rgb(15, 15, 43);
+    border-radius: 5px;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+}
+body{
+     background-color: rgb(252, 247, 239);
+}
